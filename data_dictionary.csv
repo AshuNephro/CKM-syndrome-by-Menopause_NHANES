@@ -1,0 +1,40 @@
+"variable","description","n_missing"
+"seqn","NHANES respondent sequence number (SEQN); public, not identifying",0
+"release","NHANES release",0
+"strata","Masked variance stratum, prefixed by release",0
+"psu","Masked variance unit, prefixed by stratum",0
+"weight_exam","Examination weight (WTMEC2YR, WTMECPRP) pooled over 11.2 years; use for cardiovascular disease",0
+"weight_fasting","Fasting subsample weight (WTSAF2YR, WTSAFPRP) pooled over 11.2 years; 0 = not in the fasting subsample or no valid fast; use for CKM staging",0
+"weight_blood","For the nonfasting sensitivity analysis: examination weight, or phlebotomy weight (WTPH2YR) in 2021-2023, pooled over 11.2 years",0
+"age","Age at interview, years (80 = 80 or older)",0
+"race_ethnicity","Self-reported, 5 categories",0
+"asian","1 = non-Hispanic Asian (lower BMI and waist cutoffs applied)",0
+"group","premenopausal; natural (menopause at 40 y or later, uterus and ovaries kept); premature_natural (natural menopause before 40 y); hysterectomy (at least 1 ovary kept); oophorectomy (both ovaries removed); unclassifiable",0
+"age_last_period","Age at last menstrual period, years",8046
+"age_hysterectomy","Age at hysterectomy, years; asked 2011-2016 only",14283
+"age_oophorectomy","Age when both ovaries were removed, years",14240
+"bmi","Body mass index, kg/m2",241
+"waist_cm","Waist circumference, cm",1039
+"sbp_mean","Mean systolic blood pressure, mm Hg",1009
+"dbp_mean","Mean diastolic blood pressure, mm Hg (zero readings dropped)",1028
+"hba1c","Hemoglobin A1c, %",758
+"fasting_hours","Hours fasted before blood draw",3003
+"glucose_fasting","Fasting plasma glucose, mg/dL; 2011-2014 values converted with the NCHS equation",8336
+"triglycerides_fasting","Triglycerides, fasting subsample, mg/dL",8576
+"triglycerides_panel","Triglycerides, routine biochemistry panel, mg/dL; sensitivity analysis only",1191
+"hdl","HDL cholesterol, mg/dL",1124
+"total_cholesterol","Total cholesterol, mg/dL",1124
+"egfr_2021","eGFR, 2021 CKD-EPI creatinine equation, mL/min/1.73 m2",1203
+"uacr","Urine albumin-creatinine ratio, mg/g",401
+"bp_medication","1 = taking blood pressure medication",0
+"lipid_medication","1 = taking cholesterol medication",0
+"diabetes_reported","1 = diabetes diagnosis, insulin, or glucose-lowering pills",0
+"current_smoker","1 = current smoker",13
+"income_poverty_ratio","Family income to poverty ratio (5 = 5 or higher)",1750
+"education","1 <9th grade; 2 9th-11th grade; 3 high school; 4 some college; 5 college graduate",15
+"prevent_cvd_10y","PREVENT base-equation 10-year total CVD risk, proportion",2077
+"prevent_cvd_10y_a1c","PREVENT risk with diabetes defined without fasting glucose; sensitivity analysis only",2077
+"kdigo","KDIGO risk used for staging: 0 low; 1 moderate to high; 2 very high (includes dialysis)",1409
+"cvd","1 = self-reported heart failure, coronary heart disease, angina, myocardial infarction, or stroke",63
+"age_first_cvd_dx","Youngest reported age at diagnosis of any of these, years; not asked 2021-2023",14685
+"dialysis","1 = dialysis in past 12 months",0
